@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Literature Search"
+  short_description: "Search scholarly sources with auditable evidence trails"
+  default_prompt: "Use $evidence-literature-search to find and assess research papers on my topic."
